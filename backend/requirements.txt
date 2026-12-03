@@ -1,0 +1,35 @@
+# Core Web Framework & GIS Database
+Django==5.0.14
+djangorestframework==3.15.2
+django-cors-headers==4.3.1
+psycopg2-binary==2.9.12
+
+# Real-time WebSockets & ASGI Server
+channels==4.0.0
+channels-redis==4.1.0
+daphne==4.2.3
+redis==8.1.0
+websocket-client==1.9.0
+
+# Image & Media Handling (POD Uploads)
+Pillow==12.3.0
+
+# Data Science & ALNS Algorithm Core
+pandas==2.2.3
+numpy==2.0.2
+python-dateutil==2.9.0.post0
+pytz==2026.3.post1
+tzdata==2026.3
+
+# Networking & HTTP Requests
+requests==2.32.5
+urllib3==2.7.0
+certifi==2026.7.22
+charset-normalizer==3.5.0
+idna==3.18
+
+# Async & Utilities
+asgiref==3.12.1
+sqlparse==0.5.5
+typing_extensions==4.16.0
+packaging==26.3
